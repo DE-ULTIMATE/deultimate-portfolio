@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://de-ultimate.github.io/deultimate-portfolio/sitemap.xml
